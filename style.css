@@ -29,3 +29,8 @@ nav a{margin-inline-start:30px;font-size:17px;font-weight:600;color:#374151;text
 .btn,.btn2{text-decoration:none}.art2 img{max-height:380px;object-fit:cover}
 html[dir=ltr] body{direction:ltr}html[dir=ltr] td:first-child{text-align:left}html[dir=ltr] .art div{border-right:0;border-left:5px solid #f59e0b}.sw{background:#0b1020;color:#fff!important;padding:6px 14px;border-radius:20px;font-size:15px!important}html[dir=ltr] nav a{margin-inline-start:0;margin-inline-end:28px}html[dir=ltr] .logo{font-family:'Noto Sans',sans-serif}html[dir=ltr] .hero h1,html[dir=ltr] h2,html[dir=ltr] .art2 h1{font-family:'Noto Sans',sans-serif}
 .hero{height:auto!important;min-height:460px}html[dir=ltr] .hero h1{font-size:44px;width:700px;max-width:100%}html[dir=ltr] .hero p{width:620px;max-width:100%}
+.picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:14px 0 10px}
+.pick{border:1px solid #e5e7eb;border-radius:14px;padding:16px;background:#fff;display:flex;flex-direction:column;gap:8px}
+.pick h3{font-size:17px;margin:0;line-height:1.3}
+.pick p{font-size:14px;margin:0;color:#374151;line-height:1.55;flex:1}
+.pick .btn{font-size:14px;padding:9px 12px;text-align:center;margin:0}
